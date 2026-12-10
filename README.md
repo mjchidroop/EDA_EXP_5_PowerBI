@@ -202,6 +202,8 @@ Create a single report page containing:
 Finally, identify at least three meaningful business insights from the analysis.
 
 **Expected Output**
+<img width="1201" height="666" alt="image" src="https://github.com/user-attachments/assets/414b4367-0b5a-4fae-bc2c-fbca3ee61e8a" />
+
 
 **Result**
 
